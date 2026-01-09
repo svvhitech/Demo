@@ -1,9 +1,70 @@
 <!DOCTYPE html>
 <html>
-    <head>
+<head>
+    <title>My Simple Portfolio</title>
+    <style>
+        /* This is where our CSS will go */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            text-align: center;
+            background-color: #f4f4f4;
+        }
+        header {
+            background-color: #333;
+            color: white;
+            padding: 20px;
+        }
+        .profile-pic {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%; /* This makes the image a circle */
+            border: 5px solid white;
+            margin-top: 20px;
+        }
+        section {
+            padding: 40px;
+            background: white;
+            margin: 20px auto;
+            width: 80%;
+            border-radius: 10px;
+            box-shadow: 0px 4px 8px rgba(0,0,0,0.1);
+        }
+        .btn {
+            background-color: #007bff;
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
 
-    </head>
-    <body>
-        <h1>Hello</h1>
-    </body>
+    <header>
+        <h1>Hi, I'm [Your Name]</h1>
+        <p>Learning Web Development</p>
+    </header>
+
+    <section>
+        <h2>About Me</h2>
+        <p>I am starting my journey with HTML and CSS. I want to build beautiful and functional websites.</p>
+    </section>
+
+    <section>
+        <h2>My Skills</h2>
+        <ul style="list-style: none; padding: 0;">
+            <li>✅ HTML Basics</li>
+            <li>✅ CSS Styling</li>
+            <li>✅ Persistence</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Contact Me</h2>
+        <p>Want to work together? Email me below:</p>
+        <a href="mailto:your@email.com" class="btn">Send Email</a>
+    </section>
+
+</body>
 </html>
